@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Page – Multimedia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>My Personal Page</h1>
+    <p class="tagline">Living every day with passion and joy</p>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About me</a></li>
+        <li><a href="#passions">My passions</a></li>
+        <li><a href="#favorites">Favorites</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#video-youtube">YouTube</a></li>
+        <li><a href="#dynamic">Quote of the day</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content grid -->
+  <main class="grid">
+    <section id="about" class="card">
+      <h2>About me</h2>
+      <p>Hi, I’m Arnulf: outgoing, soccer fan and movie lover. I enjoy sharing good moments and learning new things.</p>
+    </section>
+
+    <section id="passions" class="card">
+      <h2>My passions</h2>
+      <ul>
+        <li>⚽ Playing and watching soccer</li>
+        <li>🎬 Movies and series</li>
+        <li>🤝 Meeting people and connecting</li>
+      </ul>
+    </section>
+
+    <section id="favorites" class="card">
+      <h2>Favorites</h2>
+      <h3>Food</h3>
+      <ul><li>Salchipapa</li><li>Bandeja paisa</li><li>Lasagna</li></ul>
+      <h3>Series</h3>
+      <ul><li>Dexter</li><li>The Boys</li><li>Breaking Bad</li></ul>
+      <h3>Artists</h3>
+      <ul><li>Blessd</li><li>Heladio</li><li>Myke Towers</li></ul>
+    </section>
+  </main>
+
+  <!-- Gallery -->
+  <section id="gallery" class="card wide">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://i.imgur.com/FMmFmoy.jpg" alt="Selfie in a park" />
+      <img src="https://i.imgur.com/Nq1fs8z.jpg" alt="Photo of a sunset" />
+      <img src="https://i.imgur.com/Qf00t4g.jpg" alt="Arnulf playing soccer" />
+    </div>
+  </section>
+
+  <!-- YouTube video -->
+  <section id="video-youtube" class="card wide">
+    <h2>YouTube video</h2>
+    <div class="video-frame" role="group" aria-label="Embedded YouTube video">
+      <iframe
+        src="https://www.youtube.com/embed/qG3WbTKFe2k"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </section>
+
+  <!-- Joke of the day -->
+  <section id="dynamic" class="card">
+    <h2>Quote of the day (Joke)</h2>
+    <p id="quote" class="muted">The early bird… finds everything closed.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="card">
+    <h2>Contact</h2>
+    <p>Want to talk? Write me at <a href="mailto:arnulf@example.com">arnulfbermuds@gmail.com</a></p>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2025 Arnulf – My Personal Page</p>
+  </footer>
+</body>
+</html>
